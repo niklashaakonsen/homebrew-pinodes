@@ -1,6 +1,6 @@
 cask "pinodes" do
-  version "0.2.0"
-  sha256 "d520e97568e4044ae3c1ec54ce0e3e6c2f569b03b7d7885539ae8b12ebb20b78"
+  version "0.3.0"
+  sha256 "15e618e5a90f8116bc46a376f9cd580904c43949f29d31ac3fa891dcdb0e76c4"
 
   url "https://github.com/niklashaakonsen/homebrew-pinodes/releases/download/v#{version}/pinodes-#{version}-macos.zip"
   name "pinodes"
