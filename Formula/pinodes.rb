@@ -6,11 +6,11 @@ class Pinodes < Formula
   depends_on :linux
 
   on_intel do
-    url "https://github.com/niklashaakonsen/homebrew-pinodes/releases/download/v#{version}}/pinodes-#{version}-linux-amd64.tar.gz"
+    url "https://github.com/niklashaakonsen/homebrew-pinodes/releases/download/v#{version}/pinodes-#{version}-linux-amd64.tar.gz"
     sha256 "db964a0edf105e340445a9594bdb975a10ffd4d75d8bf70bbad36e8fb2ae0471"
   end
   on_arm do
-    url "https://github.com/niklashaakonsen/homebrew-pinodes/releases/download/v#{version}}/pinodes-#{version}-linux-arm64.tar.gz"
+    url "https://github.com/niklashaakonsen/homebrew-pinodes/releases/download/v#{version}/pinodes-#{version}-linux-arm64.tar.gz"
     sha256 "191268a2f75cac0c3d5079ff99fc34c088be1331556894c0accd07f11fb91ed3"
   end
 
